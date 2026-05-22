@@ -1,0 +1,14 @@
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\bin\Debug\net8.0\кр за 2 сем.exe
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\bin\Debug\net8.0\кр за 2 сем.deps.json
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\bin\Debug\net8.0\кр за 2 сем.runtimeconfig.json
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\bin\Debug\net8.0\кр за 2 сем.dll
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\bin\Debug\net8.0\кр за 2 сем.pdb
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.AssemblyInfoInputs.cache
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.AssemblyInfo.cs
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.csproj.CoreCompileInputs.cache
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.dll
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\refint\кр за 2 сем.dll
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.pdb
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\кр за 2 сем.genruntimeconfig.cache
+C:\Users\azali\source\repos\дз 2\кр за 2 сем\obj\Debug\net8.0\ref\кр за 2 сем.dll
